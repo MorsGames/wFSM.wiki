@@ -1,4 +1,4 @@
-# WalrusFSM API Reference
+# wFSM API Reference
 
 ## Constructors
 
@@ -15,22 +15,17 @@ A finite state machine.
 ## Static Methods for State
 
 ### on_enter()
-The function that gets called when the machine enters the current state.
+The event that gets called when StateMachine enters the current state.
 
 &nbsp;
 
 ### on_leave()
-The function that gets called when the machine leaves the current state.
+The event that gets called when StateMachine leaves the current state.
 
 &nbsp;
 
-### update()
-The function that gets called when the "update" fuction of the state machine is called.
-
-&nbsp;
-
-### draw()
-The function that gets called when the "draw" fuction of the state machine is called.
+### on_update()
+The event that gets called when the "update" method of the StateMachine is called.
 
 &nbsp;
 
@@ -106,9 +101,13 @@ Destroys the current StateMachine to free the memory.
 &nbsp;
 
 ### update()
-Executes the "update" function of the current State.
+Executes the "update" event of the current State.
 
 &nbsp;
 
-### draw()
-Executes the "draw" function of the current State.
+### run_event(event_name)
+Executes a specific event of the current State.
+
+|Param|Type|Description|
+|---|---|---|
+|event_name|string|Name of the event to execute.|
