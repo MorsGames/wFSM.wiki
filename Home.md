@@ -36,8 +36,8 @@ Adds a state to the finite state machine.
 
 |Param|Type|Description|
 |---|---|---|
-|index|anything|The unique index varable used to keep track of the state. Using enums is recommended, but you can also use strings if you really want to.|
-|state|State|The state to be added.|
+|index|mixed|The unique index variable used to keep track of the state. Using enums is recommended, but you can also use strings if you really want to.|
+|state|struct|The state to be added.|
 
 &nbsp;
 
@@ -46,7 +46,7 @@ Removes a state from the finite state machine.
 
 |Param|Type|Description|
 |---|---|---|
-|index|anything|Index of the state that's going to be removed.|
+|index|mixed|Index of the state that's going to be removed.|
 
 &nbsp;
 
@@ -55,7 +55,7 @@ Changes the current state of StateMachine to the provided index.
 
 |Param|Type|Description|
 |---|---|---|
-|index|anything|Index of the state that's going to be set as the new one.|
+|index|mixed|Index of the state that's going to be set as the new one.|
 
 &nbsp;
 
